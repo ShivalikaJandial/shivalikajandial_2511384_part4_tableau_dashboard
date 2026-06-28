@@ -1,0 +1,1 @@
+Chart selection explanation: Profit optimization dashboard

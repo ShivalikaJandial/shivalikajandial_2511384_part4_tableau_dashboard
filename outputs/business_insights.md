@@ -1,0 +1,1 @@
+Insights: Profit optimization dashboard
